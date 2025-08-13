@@ -1,0 +1,9 @@
+{
+  "name": "AI Agent Master",
+  "description": "An AI-powered agent platform to assist with code generation, bot creation, and automated script installation. Interact with a master AI agent through a sleek chat interface to bring your projects to life.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "prompt": ""
+}
